@@ -1,0 +1,16 @@
+# Hardhat
+artifacts/
+cache/
+typechain/
+typechain-types/
+cov/
+coverage/
+coverage.json
+# Hardhat Runtime Environment (HRE)
+.env
+# Dependencies
+node_modules/
+# Misc
+.DS_Store
+.history
+.vscode/
